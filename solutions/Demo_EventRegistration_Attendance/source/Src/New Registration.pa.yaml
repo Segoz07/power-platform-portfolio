@@ -1,0 +1,543 @@
+# ************************************************************************************************
+# Warning: YAML source code for Canvas Apps should only be used to review changes made within Power Apps Studio and for minor edits (Preview).
+# Use the maker portal to create and edit your Power Apps.
+# 
+# The schema file for Canvas Apps is available at https://go.microsoft.com/fwlink/?linkid=2304907
+# 
+# For more information, visit https://go.microsoft.com/fwlink/?linkid=2292623
+# ************************************************************************************************
+Screens:
+  New Registration:
+    Children:
+      - ScreenContainer3:
+          Control: GroupContainer@1.5.0
+          Variant: AutoLayout
+          Properties:
+            Fill: =RGBA(245, 245, 245, 1)
+            Height: =Parent.Height
+            LayoutAlignItems: =LayoutAlignItems.Stretch
+            LayoutDirection: =LayoutDirection.Vertical
+            LayoutGap: =16
+            PaddingBottom: =16
+            PaddingLeft: =16
+            PaddingRight: =16
+            PaddingTop: =16
+            Width: =Parent.Width
+          Children:
+            - HeaderContainer3:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.SetByContainer
+                  FillPortions: =0
+                  Height: =75
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  RadiusBottomLeft: =8
+                  RadiusBottomRight: =8
+                  RadiusTopLeft: =8
+                  RadiusTopRight: =8
+                Children:
+                  - Header2:
+                      Control: Header@0.0.44
+                      Properties:
+                        IsProfilePictureVisible: =false
+                        Logo: ='WhatsApp Image 2024-08-15 at 07.48.35_1a8683f7_1'
+                        Title: ="Register New Participant"
+            - MainContainer3:
+                Control: GroupContainer@1.5.0
+                Variant: AutoLayout
+                Properties:
+                  AlignInContainer: =AlignInContainer.SetByContainer
+                  DropShadow: =DropShadow.None
+                  LayoutAlignItems: =LayoutAlignItems.Stretch
+                  LayoutDirection: =LayoutDirection.Horizontal
+                  LayoutGap: =16
+                  LayoutWrap: =true
+                  PaddingBottom: =2
+                  PaddingLeft: =2
+                  PaddingRight: =2
+                  PaddingTop: =2
+                Children:
+                  - FormContainer1:
+                      Control: GroupContainer@1.5.0
+                      Variant: AutoLayout
+                      Properties:
+                        AlignInContainer: =AlignInContainer.SetByContainer
+                        FillPortions: =7
+                        LayoutDirection: =LayoutDirection.Vertical
+                        LayoutGap: =16
+                        LayoutOverflowY: =LayoutOverflow.Scroll
+                        PaddingBottom: =15
+                        PaddingLeft: =15
+                        PaddingRight: =15
+                        PaddingTop: =15
+                        RadiusBottomLeft: =8
+                        RadiusBottomRight: =8
+                        RadiusTopLeft: =8
+                        RadiusTopRight: =8
+                      Children:
+                        - Form1:
+                            Control: Form@2.4.4
+                            Layout: Vertical
+                            Properties:
+                              DataSource: =Table1_1
+                              DefaultMode: =FormMode.New
+                              LayoutMinWidth: =0
+                              NumberOfColumns: =1
+                              OnSuccess: ="Your entry has been submitted!"
+                            Children:
+                              - Full Name_DataCard4:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="Full_x0020_Name"
+                                    Default: =ThisItem.'Full Name'
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'Full Name')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'Full Name')
+                                    Required: =false
+                                    Update: =DataCardValue23.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =0
+                                  Children:
+                                    - DataCardKey26:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue23:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey26.Y + DataCardKey26.Height + 4
+                                    - ErrorMessage26:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue23.Y + DataCardValue23.Height
+                                    - StarVisible26:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey26.Y
+                              - Email address (Check Mail/JunkMail/Spam for Response After Submission)_DataCard3:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="Email_x0020_address_x0020_(Check_x0020_Mail_x002f_JunkMail_x002f_Spam_x0020_for_x0020_Response_x0020_After_x0020_Submission)"
+                                    Default: =ThisItem.'Email address (Check Mail/JunkMail/Spam for Response After Submission)'
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'Email address (Check Mail/JunkMail/Spam for Response After Submission)')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'Email address (Check Mail/JunkMail/Spam for Response After Submission)')
+                                    Required: =false
+                                    Update: =DataCardValue24.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =1
+                                  Children:
+                                    - DataCardKey27:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue24:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey27.Y + DataCardKey27.Height + 4
+                                    - ErrorMessage27:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue24.Y + DataCardValue24.Height
+                                    - StarVisible27:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey27.Y
+                              - ID_DataCard3:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="ID"
+                                    Default: =ThisItem.ID
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,ID)
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, ID)
+                                    Required: =false
+                                    Update: =DataCardValue25.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =2
+                                  Children:
+                                    - DataCardKey28:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue25:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey28.Y + DataCardKey28.Height + 4
+                                    - ErrorMessage28:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue25.Y + DataCardValue25.Height
+                                    - StarVisible28:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey28.Y
+                              - Organization/Sector_DataCard3:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="Organization_x002f_Sector"
+                                    Default: =ThisItem.'Organization/Sector'
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'Organization/Sector')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'Organization/Sector')
+                                    Required: =false
+                                    Update: =DataCardValue26.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =3
+                                  Children:
+                                    - DataCardKey29:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue26:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey29.Y + DataCardKey29.Height + 4
+                                    - ErrorMessage29:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue26.Y + DataCardValue26.Height
+                                    - StarVisible29:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey29.Y
+                              - Job Title/Position_DataCard3:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="Job_x0020_Title_x002f_Position"
+                                    Default: =ThisItem.'Job Title/Position'
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'Job Title/Position')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'Job Title/Position')
+                                    Required: =false
+                                    Update: =DataCardValue27.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =4
+                                  Children:
+                                    - DataCardKey30:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue27:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey30.Y + DataCardKey30.Height + 4
+                                    - ErrorMessage30:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue27.Y + DataCardValue27.Height
+                                    - StarVisible30:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey30.Y
+                              - WhatsApp Phone number _DataCard3:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="WhatsApp_x0020_Phone_x0020_number "
+                                    Default: =ThisItem.'WhatsApp Phone number '
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'WhatsApp Phone number ')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'WhatsApp Phone number ')
+                                    Required: =false
+                                    Update: =DataCardValue28.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =5
+                                  Children:
+                                    - DataCardKey31:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue28:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey31.Y + DataCardKey31.Height + 4
+                                    - ErrorMessage31:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue28.Y + DataCardValue28.Height
+                                    - StarVisible31:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey31.Y
+                              - Linkedin Profile (Optional)_DataCard2:
+                                  Control: TypedDataCard@1.0.8
+                                  Variant: TextualEdit
+                                  IsLocked: true
+                                  Properties:
+                                    DataField: ="Linkedin_x0020_Profile_x0020_(Optional)"
+                                    Default: =ThisItem.'Linkedin Profile (Optional)'
+                                    DisplayName: =DataSourceInfo([@Table1_1],DataSourceInfo.DisplayName,'Linkedin Profile (Optional)')
+                                    MaxLength: =DataSourceInfo([@Table1_1], DataSourceInfo.MaxLength, 'Linkedin Profile (Optional)')
+                                    Required: =false
+                                    Update: =DataCardValue29.Value
+                                    Width: =1300
+                                    X: =0
+                                    Y: =6
+                                  Children:
+                                    - DataCardKey32:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldName
+                                        Properties:
+                                          Height: =22
+                                          Text: =Parent.DisplayName
+                                          Weight: ='TextCanvas.Weight'.Semibold
+                                          Width: =Parent.Width - 48
+                                          Wrap: =false
+                                          X: =24
+                                          Y: =10
+                                    - DataCardValue29:
+                                        Control: TextInput@0.0.54
+                                        MetadataKey: FieldValue
+                                        Properties:
+                                          AccessibleLabel: =Parent.DisplayName
+                                          DisplayMode: =Parent.DisplayMode
+                                          Mode: ="'TextInputCanvas.Mode'.TextInputModeSingleLine"
+                                          Required: =Parent.Required
+                                          ValidationState: =If(IsBlank(Parent.Error), "None", "Error")
+                                          Value: =Parent.Default
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardKey32.Y + DataCardKey32.Height + 4
+                                    - ErrorMessage32:
+                                        Control: Text@0.0.51
+                                        MetadataKey: ErrorMessage
+                                        Properties:
+                                          Height: =30
+                                          Text: =Parent.Error
+                                          Visible: =And(!IsBlank(Parent.Error), Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =Parent.Width - 48
+                                          X: =24
+                                          Y: =DataCardValue29.Y + DataCardValue29.Height
+                                    - StarVisible32:
+                                        Control: Text@0.0.51
+                                        MetadataKey: FieldRequired
+                                        Properties:
+                                          Align: ='TextCanvas.Align'.Center
+                                          Height: =30
+                                          Text: ="*"
+                                          Visible: =And(Parent.Required, Parent.DisplayMode=DisplayMode.Edit)
+                                          Width: =30
+                                          Y: =DataCardKey32.Y
+                        - ButtonContainer1:
+                            Control: GroupContainer@1.5.0
+                            Variant: AutoLayout
+                            Properties:
+                              DropShadow: =DropShadow.None
+                              FillPortions: =0
+                              Height: =50
+                              LayoutDirection: =LayoutDirection.Horizontal
+                              LayoutGap: =10
+                              LayoutJustifyContent: =LayoutJustifyContent.End
+                              LayoutMinWidth: =0
+                              PaddingBottom: =10
+                              PaddingRight: =24
+                              PaddingTop: =10
+                            Children:
+                              - CancelButton1:
+                                  Control: Button@0.0.45
+                                  Properties:
+                                    AccessibleLabel: ="Cancel form button"
+                                    AlignInContainer: =AlignInContainer.Center
+                                    Appearance: ='ButtonCanvas.Appearance'.Secondary
+                                    OnSelect: =ResetForm(Form1)
+                                    Text: ="Cancel"
+                                    Width: =120
+                              - SubmitButton1:
+                                  Control: Button@0.0.45
+                                  Properties:
+                                    AccessibleLabel: ="Submit form button"
+                                    AlignInContainer: =AlignInContainer.Center
+                                    OnSelect: |+
+                                      =SubmitForm(Form1);
+                                      ResetForm(Form1);
+                                    Text: ="Submit"
+                                    Width: =120
+      - Icon1_4:
+          Control: Classic/Icon@2.5.0
+          Properties:
+            Color: =Color.White
+            Icon: =Icon.Home
+            OnSelect: =Navigate('Welcome page')
+            X: =1270
+            Y: =17

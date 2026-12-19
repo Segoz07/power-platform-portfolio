@@ -1,0 +1,171 @@
+# ************************************************************************************************
+# Warning: YAML source code for Canvas Apps should only be used to review changes made within Power Apps Studio and for minor edits (Preview).
+# Use the maker portal to create and edit your Power Apps.
+# 
+# The schema file for Canvas Apps is available at https://go.microsoft.com/fwlink/?linkid=2304907
+# 
+# For more information, visit https://go.microsoft.com/fwlink/?linkid=2292623
+# ************************************************************************************************
+Screens:
+  Welcome page:
+    Children:
+      - Container1:
+          Control: GroupContainer@1.5.0
+          Variant: ManualLayout
+          Properties:
+            Height: =724
+            Width: =1326
+            X: =21
+            Y: =21
+          Children:
+            - Container2:
+                Control: GroupContainer@1.5.0
+                Variant: ManualLayout
+                Properties:
+                  Fill: =RGBA(9, 33, 98, 1)
+                  Height: =68
+                  Width: =1320
+                  X: =3
+            - Image1:
+                Control: Image@2.2.3
+                Properties:
+                  Height: =638
+                  Image: ='pngtree-blue-technology-background-banner-image_125518'
+                  ImagePosition: =ImagePosition.Stretch
+                  Width: =1320
+                  X: =3
+                  Y: =65
+      - Rectangle1:
+          Control: Rectangle@2.3.0
+          Properties:
+            BorderStyle: =BorderStyle.None
+            Fill: =RGBA(47, 163, 34, 1)
+            Height: =212
+            Width: =438
+            X: =438
+            Y: =255
+      - ButtonCanvas1:
+          Control: Button@0.0.45
+          Properties:
+            BasePaletteColor: =RGBA(44, 201, 44, 1)
+            Height: =42
+            OnSelect: =Navigate('New Registration')
+            Text: ="New Registration"
+            Width: =142
+            X: =485
+            Y: =478
+      - TextCanvas1:
+          Control: Text@0.0.51
+          Properties:
+            FontColor: =RGBA(255, 255, 255, 1)
+            Height: =56
+            Size: =35
+            Text: ="ORGANISATION NAME"
+            Weight: ='TextCanvas.Weight'.Bold
+            Width: =735
+            X: =293
+            Y: =21
+      - TextCanvas2:
+          Control: Text@0.0.51
+          Properties:
+            FontColor: =RGBA(255, 255, 255, 1)
+            Height: =36
+            Size: =20
+            Text: ="(Client organisation)"
+            Weight: ='TextCanvas.Weight'.Semibold
+            Width: =286
+            X: =525
+            Y: =189
+      - TextCanvas3:
+          Control: Text@0.0.51
+          Properties:
+            Align: ='TextCanvas.Align'.Center
+            Font: =Font.'Lato Black'
+            FontColor: =RGBA(255, 255, 255, 1)
+            Height: =204
+            Size: =50
+            Text: ="DATASPHERE BOOTCAMP 2024"
+            Weight: ='TextCanvas.Weight'.Semibold
+            Width: =398
+            X: =458
+            Y: =254
+      - TextCanvas4:
+          Control: Text@0.0.51
+          Properties:
+            FontColor: =RGBA(255, 255, 255, 1)
+            Height: =52
+            Size: =30
+            Text: ="15th - 17th Aug. 2024"
+            Width: =302
+            X: =525
+            Y: =521
+      - TextCanvas4_1:
+          Control: Text@0.0.51
+          Properties:
+            Align: ='TextCanvas.Align'.Center
+            FontColor: =RGBA(255, 255, 255, 1)
+            Height: =86
+            Size: =30
+            Text: ="PSSDC COMPLEX MAGODO, KETU LAGOS."
+            Weight: ='TextCanvas.Weight'.Semibold
+            Width: =403
+            X: =462
+            Y: =559
+      - Rectangle2:
+          Control: Rectangle@2.3.0
+          Properties:
+            Fill: =Color.GhostWhite
+            Height: =70
+            Width: =1326
+            X: =21
+            Y: =675
+      - Image2:
+          Control: Image@2.2.3
+          Properties:
+            Height: =54
+            Image: ='WhatsApp Image 2024-08-14 at 16.10.52_8d12bec9'
+            Width: =54
+            X: =525
+            Y: =684
+      - Image3:
+          Control: Image@2.2.3
+          Properties:
+            Height: =48
+            Image: ='WhatsApp Image 2024-08-14 at 16.10.52_16cbca47'
+            Width: =46
+            X: =614
+            Y: =687
+      - Image4:
+          Control: Image@2.2.3
+          Properties:
+            Height: =66
+            Image: ='WhatsApp Image 2024-08-14 at 16.10.52_84fc20e3'
+            Width: =54
+            X: =708
+            Y: =679
+      - Image5:
+          Control: Image@2.2.3
+          Properties:
+            Height: =95
+            Image: ='WhatsApp Image 2024-08-14 at 16.10.52_f1d59916'
+            Width: =87
+            X: =791
+            Y: =664
+      - ButtonCanvas1_1:
+          Control: Button@0.0.45
+          Properties:
+            BasePaletteColor: =RGBA(44, 201, 44, 1)
+            Height: =42
+            OnSelect: =Navigate(ParticipInfo)
+            Text: ="Attendance "
+            Width: =142
+            X: =686
+            Y: =478
+      - Image6:
+          Control: Image@2.2.3
+          Properties:
+            Height: =63
+            Image: ='WhatsApp Image 2024-08-15 at 07.48.35_1a8683f7'
+            Width: =52
+            X: =438
+            Y: =684
