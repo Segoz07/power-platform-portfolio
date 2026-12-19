@@ -34,9 +34,10 @@ See [`docs/data-model.md`](docs/data-model.md) for the tables and columns.
 | ![Participant info and attendance](screenshots/03-participant-info-and-attendance.png) | ![Payment list](screenshots/04-payment-list.png) |
 
 ## Result
-- **[ADD: number of participants registered through the app]**
-- **[ADD: what it replaced / time saved on check-in, if known]**
-- **[ADD: who used it on the day]**
+- Around 80 participants registered through the app over the three days
+- Replaced paper sign-in sheets, so check-in was quicker
+- Used by the registration desk team on the day of the event
+- Used to check-in participants on the other two days as a form of attendance recording
 
 ## Tools
 Power Apps (canvas) · Excel tables · SharePoint lists · Microsoft 365 Users connector
